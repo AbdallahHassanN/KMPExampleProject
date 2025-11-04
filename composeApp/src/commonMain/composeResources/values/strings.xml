@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">KMPProject</string>
+    <string name="current_level">The current level is %1$d</string>
+</resources>
